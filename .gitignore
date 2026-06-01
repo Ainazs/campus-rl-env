@@ -1,0 +1,27 @@
+@"
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+
+# RL artifacts
+*.zip
+*.pkl
+checkpoints/
+models/
+logs/
+tensorboard/
+runs/
+wandb/
+
+# OS / editor
+.vscode/
+.DS_Store
+Thumbs.db
+"@ | Out-File -FilePath .gitignore -Encoding utf8
